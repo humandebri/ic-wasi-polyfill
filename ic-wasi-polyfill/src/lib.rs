@@ -2049,7 +2049,7 @@ pub fn init_with_memory_manager<M: Memory + 'static>(
     seed: &[u8],
     env_pairs: &[(&str, &str)],
     memory_manager: &MemoryManager<M>,
-    memory_index_range: Range<u8>,
+    memory_index_range: Range<u16>,
 ) {
     FS.with(|fs| {
         let mut fs = fs.borrow_mut();
